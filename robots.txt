@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+sitemap: https://www.acdc-fiscalite.com/sitemap.xml
